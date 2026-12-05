@@ -18,7 +18,7 @@ Focused on Computer Vision, Machine Learning, and Natural Language Processing. C
 
 ### 💻 Tech Stack
 
-* **Languages & Databases:** Python, C, SQL
+* **Languages & Databases:** <img src="https://skillicons.dev/icons?i=python,c,mysql" />
 * **ML & Computer Vision:** PyTorch, Scikit-learn, YOLO, OpenCV, SymPy
 * **Robotics & Tools:** ROS, Linux, MATLAB
 
