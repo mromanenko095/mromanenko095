@@ -20,10 +20,12 @@ Focused on Computer Vision, Machine Learning, and Natural Language Processing. C
 
 * **Languages & Databases:**
 <img src="https://skillicons.dev/icons?i=python,c,mysql" />
+
 * **ML & Computer Vision:**
 <img src="https://skillicons.dev/icons?i=pytorch,sklearn,opencv" />
 <img src="https://img.shields.io/badge/YOLO-B84DFF?style=for-the-badge" />
 <img src="https://img.shields.io/badge/SymPy-75B843?style=for-the-badge" />
+
 * **Robotics & Tools:**
 <img src="https://skillicons.dev/icons?i=ros,linux,matlab" />
 
