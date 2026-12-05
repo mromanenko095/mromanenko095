@@ -18,10 +18,12 @@ Focused on Computer Vision, Machine Learning, and Natural Language Processing. C
 
 ### 💻 Tech Stack
 
-* **Languages & Databases:** <img src="https://skillicons.dev/icons?i=python,c,mysql" />
+* **Languages & Databases:**
+<img src="https://skillicons.dev/icons?i=python,c,mysql" />
 * **ML & Computer Vision:**
 <img src="https://skillicons.dev/icons?i=pytorch,sklearn,opencv" />
-<img src="https://shields.io/YOLO-111F68?style=for-the-badge" />
-<img src="https://shields.io/SymPy-3B5526?style=for-the-badge" />
-* **Robotics & Tools:** <img src="https://skillicons.dev/icons?i=ros,linux,matlab" />
+<img src="https://img.shields.io/badge/YOLO-111F68?style=for-the-badge" />
+<img src="https://img.shields.io/badge/SymPy-3B5526?style=for-the-badge" />
+* **Robotics & Tools:**
+<img src="https://skillicons.dev/icons?i=ros,linux,matlab" />
 
