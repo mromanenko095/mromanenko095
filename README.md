@@ -4,7 +4,7 @@
 
 Focused on Computer Vision, Machine Learning, and Natural Language Processing. Currently working on automated event detection in sports video streams and text analytics for social media.
 
-[![Telegram](https://shields.io)](https://t.me)
+[![Telegram](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://t.me/modnyyj)
 [![Gmail](https://shields.io)](mailto:mromanenko095@gmail.com)
 
 ---
@@ -19,7 +19,7 @@ Focused on Computer Vision, Machine Learning, and Natural Language Processing. C
 ### 💻 Tech Stack
 
 **Languages & Databases**  
-![Python](https://shields.io)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C](https://shields.io)
 ![SQL](https://shields.io)
 
