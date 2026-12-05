@@ -21,3 +21,6 @@ Focused on Computer Vision, Machine Learning, and Natural Language Processing. C
 * **Languages & Databases:** Python, C, SQL
 * **ML & Computer Vision:** PyTorch, Scikit-learn, YOLO, OpenCV, SymPy
 * **Robotics & Tools:** ROS, Linux, MATLAB
+
+/icons?i=python,c,mysql,pytorch,sklearn,opencv,ros,linux,matlab
+
